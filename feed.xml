@@ -4,10 +4,10 @@
         <description><![CDATA[Dev Holic Blog Posts]]></description>
         <link>https://dev-holic.github.io</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 01:43:52 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 01:55:28 GMT</lastBuildDate>
         <atom:link href="https://dev-holic.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 01:43:52 GMT</pubDate>
-        <copyright><![CDATA[2026 Dev Holic]]></copyright>
+        <pubDate>Fri, 01 Jan 2027 01:55:28 GMT</pubDate>
+        <copyright><![CDATA[2027 Dev Holic]]></copyright>
         <language><![CDATA[ko]]></language>
         <item>
             <title><![CDATA[GitHub Pages에서 인기 글 5개 뽑기: GoatCounter로 방문을 기록하고 Actions로 집계하기]]></title>
